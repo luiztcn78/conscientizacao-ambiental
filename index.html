@@ -1,11 +1,112 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conscientização Ambiental</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IA e Sustentabilidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>luiz é gay</h1>
+<header class="nav"><div class="wrap">
+  <b>IA e Sustentabilidade</b>
+  <a href="#ia">IA e ambiente</a><a href="#energia">Energia</a><a href="#agua">Água</a><a href="#lixo">Lixo eletrônico</a><a href="#dicas">Dicas</a><a href="#jogo">Quiz</a><a href="#projeto">O projeto</a>
+  <button id="theme" aria-label="Alternar tema claro ou escuro">Tema</button>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <h1>A nuvem tem endereço, consome energia e bebe água.</h1>
+  <p>Cada pergunta feita a uma inteligência artificial passa por prédios cheios de servidores. Descubra o que existe por trás da tela e como usar a tecnologia com mais consciência.</p>
+  <a class="btn" href="#ia">Começar a leitura</a><a class="btn alt" href="#jogo">Ir para o quiz</a>
+  <div class="rack" aria-hidden="true">
+    <div class="unit"><i></i>Servidores processando<span>eletricidade</span></div>
+    <div class="unit"><i></i>Sistema de refrigeração<span>água e energia</span></div>
+    <div class="unit"><i></i>Equipamentos descartados<span>lixo eletrônico</span></div>
+  </div>
+</div></div>
+
+<section id="ia"><div class="wrap">
+  <h2>Inteligência artificial e meio ambiente</h2>
+  <p class="lead">A IA parece algo que existe só na tela, mas funciona em computadores reais, instalados em data centers: grandes estruturas que guardam e processam dados 24 horas por dia.</p>
+  <ol class="chain" aria-label="Caminho de uma pergunta à IA">
+    <li>Seu celular</li><li>Internet</li><li>Data center</li><li>Resposta na tela</li>
+  </ol>
+  <div class="cols">
+    <div class="panel"><h3>Por que isso importa?</h3><p>Tudo o que fazemos online usa recursos naturais em algum ponto do caminho. Entender isso é o primeiro passo para escolher melhor.</p></div>
+    <div class="panel"><h3>Nem tudo é ruim</h3><p>A IA ajuda a educação, a comunicação e a pesquisa científica. O desafio é usá-la com propósito e cobrar eficiência de quem a constrói.</p></div>
+  </div>
+</div></section>
+
+<section id="energia"><div class="wrap">
+  <h2>Consumo de energia elétrica</h2>
+  <p class="lead">Servidores precisam de eletricidade para processar dados e também para ficarem refrigerados. Quanto mais processamento, maior a demanda de energia.</p>
+  <div class="cols">
+    <div class="panel e"><h3>Treinar e usar</h3><p>Treinar modelos de IA exige muito processamento. Usá-los todos os dias, por milhões de pessoas, também soma consumo.</p></div>
+    <div class="panel e"><h3>A origem importa</h3><p>O impacto depende de a energia vir de fontes renováveis (solar, eólica, hídrica) ou de fontes que emitem mais gases de efeito estufa.</p></div>
+    <div class="panel e"><h3>Eficiência</h3><p>Equipamentos mais eficientes e pedidos mais objetivos reduzem o processamento desnecessário.</p></div>
+  </div>
+</div></section>
+
+<section id="agua"><div class="wrap">
+  <h2>Uso de água nos data centers</h2>
+  <p class="lead">Servidores esquentam. Em alguns data centers, a água entra no sistema de refrigeração para manter as máquinas em temperatura segura.</p>
+  <div class="cols">
+    <div class="panel"><h3>Nem todo data center usa água</h3><p>Depende do projeto: alguns usam ar, outros líquidos ou torres de resfriamento. Por isso o debate é sobre gestão eficiente.</p></div>
+    <div class="panel"><h3>Onde ele fica conta</h3><p>Um data center em região com pouca água pesa mais sobre a comunidade local do que um em região abundante.</p></div>
+  </div>
+  <div class="note"><b>Para pensar:</b> se a água usada para esfriar servidores fosse medida junto com a sua conta de luz digital, você mudaria algum hábito?</div>
+</div></section>
+
+<section id="lixo"><div class="wrap">
+  <h2>Lixo eletrônico</h2>
+  <p class="lead">Celulares, notebooks e servidores são fabricados com metais e outros materiais extraídos da natureza. Trocar aparelhos com frequência gera resíduos que exigem descarte correto.</p>
+  <div class="cols">
+    <div class="panel l"><h3>Antes da fabricação</h3><p>Extração de minérios e produção usam energia, água e deixam impactos nos locais de origem.</p></div>
+    <div class="panel l"><h3>Depois do uso</h3><p>Eletrônicos jogados no lixo comum podem liberar substâncias contaminantes. Pontos de coleta e logística reversa existem para isso.</p></div>
+  </div>
+</div></section>
+
+<section id="dicas"><div class="wrap">
+  <h2>Dicas para o uso consciente da tecnologia</h2>
+  <p class="lead">Marque o que você já faz. Pequenos hábitos, repetidos por muita gente, fazem diferença.</p>
+  <ul class="checks" id="checks">
+    <li><label><input type="checkbox"><span>Prolongo a vida útil do celular e do notebook com manutenção e capa de proteção.</span></label></li>
+    <li><label><input type="checkbox"><span>Evito trocar de aparelho só porque saiu um modelo novo.</span></label></li>
+    <li><label><input type="checkbox"><span>Uso IA com propósito, com perguntas claras, sem repetir pedidos à toa.</span></label></li>
+    <li><label><input type="checkbox"><span>Apago arquivos e e-mails que não preciso mais guardar na nuvem.</span></label></li>
+    <li><label><input type="checkbox"><span>Descarto pilhas, baterias e eletrônicos em pontos de coleta.</span></label></li>
+    <li><label><input type="checkbox"><span>Conserto, doo ou revendo aparelhos antes de descartar.</span></label></li>
+  </ul>
+  <div id="score" aria-live="polite"></div>
+</div></section>
+
+<section id="jogo"><div class="wrap">
+  <h2>Quiz: teste o que você aprendeu</h2>
+  <p class="lead">Cinco perguntas rápidas. Escolha uma resposta e veja a explicação.</p>
+  <div class="quiz">
+    <div class="meta"><span id="qn"></span><span id="pts"></span></div>
+    <p class="q" id="qt"></p>
+    <div class="opts" id="opts"></div>
+    <div class="fb" id="fb" aria-live="polite"></div>
+    <button class="btn" id="next" hidden>Próxima pergunta</button>
+  </div>
+</div></section>
+
+<section id="projeto"><div class="wrap">
+  <h2>Sobre o projeto</h2>
+  <p class="lead">Projeto de Educação Ambiental da disciplina de Educação Ambiental, Licenciatura em Ciências Biológicas, Universidade de Pernambuco, Campus Garanhuns.</p>
+  <div class="cols">
+    <div class="panel"><h3>Objetivo</h3><p>Promover a conscientização sobre os impactos ambientais da inteligência artificial e das tecnologias digitais, incentivando hábitos mais responsáveis e sustentáveis.</p></div>
+    <div class="panel"><h3>Público</h3><p>Estudantes, professores, funcionários e comunidade acadêmica da UPE Garanhuns.</p></div>
+    <div class="panel"><h3>Equipe</h3><p>Emanoel Francisco, Larissa Lais, Luiz Tenório, Paulo Queiroz e Thiago Henrique.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">UPE Campus Garanhuns · Licenciatura em Ciências Biológicas · Educação Ambiental · 2026</div></footer>
+
+<script src="script.js"></script>
 </body>
 </html>
